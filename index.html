@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Banner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+           box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body {
+            display: flex;
+        justify-content: center;
+         align-items: center;
+        min-height:100vh;
+            background-color: #e0e0e0;
+        } 
+        
+        .poster {
+            position: relative;
+            width: 400px;
+            height: 550px;
+            background-color: #ffffff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        .top-header {
+            position: relative;
+            /* z-index: 3; */
+            background-color: #ffffff;
+            height: 110px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding-top: 10px;
+        }
+
+        
+        .logo-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .google-logo { 
+            margin-bottom: 5px;
+        } 
+
+        .company-name {
+            font-size: 25px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        
+        .blue-section {
+            position: relative;
+            z-index: 1;
+            background-color: #094c72;
+            height: 255px;
+            padding: 25px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .package {
+            color: #93c01f;
+            font-size: 54px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .role {
+            color: #d9e6ec;
+            font-size: 25px;
+            font-weight: 900;
+            margin-top: 8px;
+        }
+
+        
+        .green-section {
+            position: relative;
+            /*z-index: 2;*/
+            background-color: #93c01f; /* popate green color*/
+            height: 185px;
+            bottom: 0;
+            padding: 25px 20px;
+        }
+
+        .student-name {
+            color: #13294b; /* Dark Navy Blue */
+            font-size: 18px;
+            font-weight: 800;
+            margin-top: 5px;
+        }
+
+        .white-tirpa {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 280px;
+            height: 280px;
+            background-color: #f4f6f7;
+            background: linear-gradient(135deg, transparent 50%, #f4f6f7 50%);
+         
+            z-index: 2;
+        }
+
+    
+        .photo {
+            position: absolute;
+            bottom: 0;
+            right: -50px;
+            width: 325px;
+            height: 330px;
+            z-index: 4;
+            object-fit: contain;
+            color: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="poster">
+        <!-- Top White box-->
+
+<div class="top-header">
+    <div class="logo-box">
+
+        <img class="google-logo" width="50" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf_boxe9UPN5GDU4jd8JMVAzyNkCatGHTHHczgqkNkHw&s">
+
+       
+
+    
+        <div class="company-name">
+            <span style="color: #4285F4;">G</span><span style="color: #EA4335;">o</span><span style="color: #FBBC05;">o</span><span style="color: #4285F4;">g</span><span style="color: #34A853;">l</span><span style="color: #EA4335;">e</span>
+        </div>
+    </div>
+</div>
+
+
+         <div class="blue-section">
+            <div class="package">₹10 LPA</div>
+            <div class="role">Junior Software<br>Engineer</div>
+        </div> 
+
+    
+        <div class="green-section">
+            <div class="student-name">SIDDHESH KAKADE</div>
+        </div>
+
+
+        <div class="white-tirpa"></div>
+
+    
+        <img class="photo" src="bannerpic.png" 
+             alt="student pic" 
+             class="photo">
+
+    </div>
+
+</body>
+</html>
